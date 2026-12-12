@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Toko online produk kreatif dan mesin usaha.">
+  <title>KaryaMart — Belanja Produk Pilihan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topbar">Produk pilihan untuk rumah, usaha, dan kreativitas Anda</div>
+  <header class="header">
+    <a class="brand" href="#"><span class="brand-mark">K</span><span>Karya<span class="brand-accent">Mart</span></span></a>
+    <nav>
+      <a href="#beranda">Beranda</a>
+      <a href="#produk">Produk</a>
+      <a href="#tentang">Tentang</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <button class="cart-button" id="openCart" aria-label="Buka keranjang">Keranjang <span id="cartCount">0</span></button>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="hero-copy">
+        <p class="eyebrow">SELAMAT DATANG DI KARYAMART</p>
+        <h1>Temukan produk<br><em>tepat untuk kebutuhanmu.</em></h1>
+        <p class="hero-desc">Mulai dari dekorasi rumah, mesin pendukung usaha, hingga layanan printing kaos DTF. Semua dalam satu tempat.</p>
+        <a class="primary-button" href="#produk">Jelajahi Produk <span>→</span></a>
+        <div class="hero-note"><span class="note-dot"></span> Praktis · Pilihan produk · Mudah dipesan</div>
+      </div>
+      <div class="hero-art">
+        <div class="art-card art-main"><img src="assets/mesin.svg" alt="Ilustrasi mesin pencacah rumput"></div>
+        <div class="art-card art-small"><img src="assets/kaos.svg" alt="Ilustrasi kaos printing DTF"></div>
+        <div class="floating-label">Produk pilihan<br><strong>untuk berbagai kebutuhan</strong></div>
+        <div class="hero-orbit"></div>
+      </div>
+    </section>
+
+    <section class="benefits">
+      <div><span class="benefit-icon">✦</span><span><b>Produk beragam</b><small>Untuk rumah dan usaha</small></span></div>
+      <div><span class="benefit-icon">✓</span><span><b>Belanja mudah</b><small>Pilih produk favoritmu</small></span></div>
+      <div><span class="benefit-icon">♡</span><span><b>Ramah pelanggan</b><small>Kami siap membantu</small></span></div>
+    </section>
+
+    <section class="products-section" id="produk">
+      <div class="section-heading">
+        <div><p class="eyebrow">KOLEKSI KAMI</p><h2>Produk unggulan</h2><p class="section-desc">Pilih produk sesuai kebutuhanmu.</p></div>
+        <div class="filters" role="group" aria-label="Filter produk">
+          <button class="filter active" data-filter="semua">Semua</button>
+          <button class="filter" data-filter="dekorasi">Dekorasi</button>
+          <button class="filter" data-filter="mesin">Mesin</button>
+          <button class="filter" data-filter="printing">Printing</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="dekorasi">
+          <div class="product-image"><span class="product-tag">Dekorasi</span><img src="assets/hi asan.svg" onerror="this.src='assets/hiasan.svg'" alt="Hiasan dinding besi"></div>
+          <div class="product-info"><p class="product-category">HIASAN RUMAH</p><h3>Hiasan Dinding Besi</h3><p class="product-description">Dekorasi dinding berbahan besi dengan tampilan artistik untuk mempercantik ruangan.</p><div class="product-bottom"><strong>Rp150.000</strong><button class="add-button" data-id="1">+ Keranjang</button></div></div>
+        </article>
+        <article class="product-card" data-category="mesin">
+          <div class="product-image warm"><span class="product-tag">Mesin</span><img src="assets/mesin.svg" alt="Mesin pencacah rumput"></div>
+          <div class="product-info"><p class="product-category">PERALATAN USAHA</p><h3>Mesin Pencacah Rumput</h3><p class="product-description">Mesin untuk membantu proses pencacahan rumput sebagai kebutuhan pakan ternak.</p><div class="product-bottom"><strong>Rp2.500.000</strong><button class="add-button" data-id="2">+ Keranjang</button></div></div>
+        </article>
+        <article class="product-card" data-category="printing">
+          <div class="product-image lilac"><span class="product-tag">Printing</span><img src="assets/kaos.svg" alt="Printing kaos DTF"></div>
+          <div class="product-info"><p class="product-category">JASA CUSTOM</p><h3>Printing Kaos DTF</h3><p class="product-description">Layanan cetak desain pada kaos dengan metode DTF. Cocok untuk kebutuhan personal atau komunitas.</p><div class="product-bottom"><strong>Mulai Rp35.000</strong><button class="add-button" data-id="3">+ Keranjang</button></div></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="tentang">
+      <div class="about-mark">K<span>M</span></div>
+      <div><p class="eyebrow">TENTANG KARYAMART</p><h2>Satu tempat untuk<br>berbagai kebutuhan.</h2><p>KaryaMart adalah konsep toko online yang menyediakan pilihan produk dekorasi, peralatan usaha, dan layanan printing. Kami ingin membuat proses melihat produk dan melakukan pemesanan menjadi lebih praktis.</p></div>
+    </section>
+
+    <section class="contact" id="kontak">
+      <div><p class="eyebrow">BUTUH INFORMASI?</p><h2>Ada yang ingin<br>ditanyakan?</h2><p>Hubungi toko untuk mendapatkan informasi lebih lanjut mengenai produk dan pemesanan.</p></div>
+      <a class="light-button" href="mailto:tokokaryamart@example.com">Hubungi Kami ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">K</span><span>Karya<span class="brand-accent">Mart</span></span></a><p>© 2026 KaryaMart. Website demo e-commerce statis.</p></footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Keranjang belanja">
+    <div class="cart-header"><div><p class="eyebrow">PESANANMU</p><h2>Keranjang</h2></div><button id="closeCart" class="close-button" aria-label="Tutup">×</button></div>
+    <div id="cartItems" class="cart-items"><div class="empty-cart">Keranjang masih kosong.<br><small>Tambahkan produk untuk mulai berbelanja.</small></div></div>
+    <div class="cart-footer"><div class="total-row"><span>Total</span><strong id="cartTotal">Rp0</strong></div><button id="checkout" class="checkout-button">Lanjutkan Pesanan</button><small class="checkout-note">Demo website statis — pesanan belum dikirim ke server.</small></div>
+  </aside>
+  <div class="toast" id="toast">Produk ditambahkan ke keranjang</div>
+  <script src="script.js"></script>
+</body>
+</html>
